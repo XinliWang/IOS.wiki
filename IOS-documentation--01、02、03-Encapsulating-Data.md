@@ -47,7 +47,7 @@ Although the scope of the pointer variable myString (the asterisk indicates itâ€
 }
 @end
 ```
-![Alt text](./1426609417304.png)
+![](file:///Users/wangxinli/%E8%AF%BE%E4%BB%B6/IOS/screenCut/2-2.png)
 ![Alt text](./1426609782942.png)
 ####5.Allocate and initialize
  The correct way to allocate and initialize an object is to nest the alloc call inside the call to init, like this:
